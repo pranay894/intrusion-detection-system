@@ -1,0 +1,66 @@
+
+# ==============================
+# Python virtual environment
+# ==============================
+.venv/
+venv/
+env/
+
+# ==============================
+# Environment variables and secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.bak
+*.migration.bak
+*.backup*
+*_backup*
+
+# ==============================
+# Python cache
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Test and coverage artifacts
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ==============================
+# Local databases
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+auth_log_forwarder_journal.json
+auth_log_forwarder_state.json
+block-test.json
+certs/
+backup_before_scheduler_fix/
+
+# ==============================
+# Editor and operating system files
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Build artifacts
+# ==============================
+build/
+dist/
+*.egg-info/
