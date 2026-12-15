@@ -5,6 +5,10 @@
 .venv/
 venv/
 env/
+node_modules/
+dist/
+dist-ssr/
+*.local
 
 # ==============================
 # Environment variables and secrets
